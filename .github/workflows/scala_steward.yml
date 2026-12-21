@@ -15,7 +15,7 @@ jobs:
           persist-credentials: false
       - name: Import GPG key
         id: import_gpg
-        uses: crazy-max/ghaction-import-gpg@2dc316deee8e90f13e1a351ab510b4d5bc0c82cd
+        uses: crazy-max/ghaction-import-gpg@a5df6135843fedd691afbe38f541d68ee155b7fb
         with:
           git_user_signingkey: true
           git_commit_gpgsign: true
