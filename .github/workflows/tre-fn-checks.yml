@@ -55,7 +55,7 @@ jobs:
           # triggering-actor could differ for re-runs: https://docs.github.com/en/actions/learn-github-actions/contexts#github-context
           role-session-name: github-actions-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Get AWS CodeArtifact pip URL
-        uses: nationalarchives/da-tre-github-actions/.github/actions/get-aws-codeartifact-pip-url@a38a32afdc8163c1ab6683d913ee97e7522dc9e0 # 0.0.88
+        uses: nationalarchives/da-tre-github-actions/.github/actions/get-aws-codeartifact-pip-url@e25a5a04bf25c7079c596f80e64b73aee4a36754 # 0.0.100
         with:
           repository: ${{ secrets.AWS_CODEARTIFACT_REPOSITORY_NAME }}
           domain: ${{ secrets.AWS_CODEARTIFACT_REPOSITORY_DOMAIN }}
@@ -92,7 +92,7 @@ jobs:
           # triggering-actor could differ for re-runs: https://docs.github.com/en/actions/learn-github-actions/contexts#github-context
           role-session-name: github-actions-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Get AWS CodeArtifact pip URL
-        uses: nationalarchives/da-tre-github-actions/.github/actions/get-aws-codeartifact-pip-url@a38a32afdc8163c1ab6683d913ee97e7522dc9e0 # 0.0.88
+        uses: nationalarchives/da-tre-github-actions/.github/actions/get-aws-codeartifact-pip-url@e25a5a04bf25c7079c596f80e64b73aee4a36754 # 0.0.100
         with:
           repository: ${{ secrets.AWS_CODEARTIFACT_REPOSITORY_NAME }}
           domain: ${{ secrets.AWS_CODEARTIFACT_REPOSITORY_DOMAIN }}
